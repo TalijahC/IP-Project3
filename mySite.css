@@ -1,0 +1,142 @@
+
+fieldset[style*="red"] {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+
+#statisticsButtons {
+    display: flex;
+    flex-direction: column;  
+    gap: 0.6rem;            
+}
+
+#statisticsButtons button {
+    align-self: flex-start;  
+    background-color: #f0f0f0;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    padding: 0.6rem 0.8rem;
+    cursor: pointer;
+    font-weight: normal;     
+    height: 38px;            
+}
+
+#statisticsButtons button:hover {
+    background-color: #e2e2e2;
+}
+
+
+#statisticsControls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 1rem 2rem; 
+    flex: 1;
+}
+
+
+#statisticsControls label {
+    display: block;
+    font-weight: normal;
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+}
+
+#statisticsControls input[type="text"] {
+    width: 100%;
+    padding: 0.4rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fafafa;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+
+fieldset[style*="red"] legend {
+    color: red;
+    font-weight: bold;
+    padding: 0 0.3rem;
+}
+
+
+fieldset.search {
+  display: flex;
+  flex-wrap: wrap;           
+  align-items: flex-start;
+  justify-content: flex-start;
+  border: 2px solid green;
+  padding: 1rem;
+  gap: 1.5rem;              
+  box-sizing: border-box;
+}
+
+fieldset.search label {
+  display: block;
+  font-weight: normal;       
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+}
+
+
+fieldset.search input[type="text"],
+fieldset.search select {
+  display: block;
+  width: 160px;
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fafafa;
+  box-sizing: border-box;
+}
+
+
+fieldset.search button {
+  align-self: flex-end;
+  background-color: #f0f0f0;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  padding: 0.6rem 0.8rem;
+  cursor: pointer;
+  font-weight: normal;
+  height: 38px;
+}
+
+fieldset.search button:hover {
+  background-color: #e2e2e2;
+}
+
+
+fieldset.search legend {
+  color: green;
+  font-weight: bold;
+  padding: 0 0.3rem;
+}
+
+.search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 10px;
+}
+
+.search label {
+  display: block;
+  font-weight: normal; 
+  margin-bottom: 4px;
+}
+
+.search div {
+  display: flex;
+  flex-direction: column; 
+  flex: 1 1 180px; 
+  min-width: 160px;
+}
+
+#searchButton {
+  align-self: flex-end; 
+  height: 36px;
+}
